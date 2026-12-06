@@ -1,4 +1,4 @@
-<a href="https://example.com">
+<a href="https://dpan00r.github.io/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="banner_dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="banner_light.svg">
