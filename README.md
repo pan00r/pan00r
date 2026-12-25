@@ -1,24 +1,3 @@
 <a href="https://dpan00r.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner_dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="banner_light.svg">
-    <img alt="Project Banner" src="banner-light.svg" width="350">
-  </picture>
-</a> <br> <br> <br>
-
-> Made with [ascii.rest](https://ascii.rest).
-
-<!--
-**thewildchip/thewildchip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <img src="./snow-train.gif" alt="Snow Train" width="100%" />
+</a>
